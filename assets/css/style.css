@@ -1,0 +1,196 @@
+/* ==========================
+   AGRO WEB STYLESHEET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#1B5E20 !important;
+}
+
+.navbar-brand{
+    font-size:24px;
+    font-weight:700;
+}
+
+.nav-link{
+    color:white !important;
+    font-weight:500;
+}
+
+.nav-link:hover{
+    color:#c8e6c9 !important;
+}
+
+/* Cards */
+
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+
+.card-header{
+    font-weight:bold;
+}
+
+/* Dashboard Cards */
+
+.dashboard-card{
+    border-radius:15px;
+    text-align:center;
+    padding:20px;
+    color:white;
+}
+
+.bg-green{
+    background:#2E7D32;
+}
+
+.bg-blue{
+    background:#1565C0;
+}
+
+.bg-orange{
+    background:#EF6C00;
+}
+
+.bg-purple{
+    background:#6A1B9A;
+}
+
+/* Buttons */
+
+.btn-success{
+    background:#2E7D32;
+    border:none;
+}
+
+.btn-success:hover{
+    background:#1B5E20;
+}
+
+.btn-danger{
+    border:none;
+}
+
+/* Tables */
+
+.table{
+    background:white;
+}
+
+.table th{
+    background:#2E7D32;
+    color:white;
+}
+
+/* Forms */
+
+.form-control{
+    border-radius:10px;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border:1px solid #2E7D32;
+}
+
+/* Product Cards */
+
+.product-card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.product-card{
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:scale(1.03);
+}
+
+/* Scheme Cards */
+
+.scheme-card{
+    transition:0.3s;
+}
+
+.scheme-card:hover{
+    transform:translateY(-8px);
+}
+
+/* Sidebar */
+
+.sidebar{
+    min-height:100vh;
+    background:#1B5E20;
+}
+
+.sidebar a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    padding:12px;
+}
+
+.sidebar a:hover{
+    background:#2E7D32;
+}
+
+/* Footer */
+
+footer{
+    background:#1B5E20;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+
+/* Assistant */
+
+.chat-box{
+    min-height:200px;
+    background:white;
+    border-radius:10px;
+    padding:15px;
+}
+
+/* Profile */
+
+.profile-card{
+    border-radius:15px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .navbar-brand{
+        font-size:20px;
+    }
+
+    .card{
+        margin-bottom:15px;
+    }
+
+}
